@@ -18,8 +18,6 @@ Three effects that make layered synths sound like one instrument. For Windows an
 
 ## Mac (Apple chip or Intel, macOS 10.13 or newer)
 
-> The Mac download is in its last tests and will be added here shortly.
-
 1. Download **Synth-layering-plugins-Mac.zip** and double-click it.
 2. In the Finder, choose Go > Go to Folder and open `~/Library/Audio/Plug-Ins`.
 3. Copy the three `.component` files to **Components** (Logic, GarageBand) and the three `.vst3` files to **VST3** (most other DAWs).
